@@ -1,6 +1,6 @@
-import 'package:flutter_riverpod_clean_architecture/core/error/failures.dart';
+import 'package:avia_mobile_banking/core/error/failures.dart';
 import 'package:fpdart/fpdart.dart';
-import 'package:flutter_riverpod_clean_architecture/features/survey/domain/entities/survey_entity.dart';
+import 'package:avia_mobile_banking/features/survey/domain/entities/survey_entity.dart';
 
 abstract class SurveyRepository {
   Future<Either<Failure, void>> submitSurvey(SurveyEntity survey);

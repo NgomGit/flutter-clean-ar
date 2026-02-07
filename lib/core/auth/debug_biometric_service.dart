@@ -1,5 +1,5 @@
 import 'package:flutter/foundation.dart';
-import 'package:flutter_riverpod_clean_architecture/core/auth/biometric_service.dart';
+import 'package:avia_mobile_banking/core/auth/biometric_service.dart';
 
 /// A debug implementation of BiometricService
 class DebugBiometricService implements BiometricService {

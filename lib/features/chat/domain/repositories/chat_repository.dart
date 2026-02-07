@@ -1,4 +1,4 @@
-import 'package:flutter_riverpod_clean_architecture/features/chat/domain/entities/message_entity.dart';
+import 'package:avia_mobile_banking/features/chat/domain/entities/message_entity.dart';
 
 abstract class ChatRepository {
   Stream<MessageEntity> getMessages();

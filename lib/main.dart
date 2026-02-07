@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
-import 'package:flutter_riverpod_clean_architecture/core/accessibility/accessibility_providers.dart';
-import 'package:flutter_riverpod_clean_architecture/core/constants/app_constants.dart';
-import 'package:flutter_riverpod_clean_architecture/core/providers/localization_providers.dart';
-import 'package:flutter_riverpod_clean_architecture/core/providers/storage_providers.dart';
-import 'package:flutter_riverpod_clean_architecture/core/router/app_router.dart';
-import 'package:flutter_riverpod_clean_architecture/core/theme/app_theme.dart';
-import 'package:flutter_riverpod_clean_architecture/core/updates/update_providers.dart';
-import 'package:flutter_riverpod_clean_architecture/l10n/app_localizations_delegate.dart';
-import 'package:flutter_riverpod_clean_architecture/l10n/l10n.dart';
+import 'package:avia_mobile_banking/core/accessibility/accessibility_providers.dart';
+import 'package:avia_mobile_banking/core/constants/app_constants.dart';
+import 'package:avia_mobile_banking/core/providers/localization_providers.dart';
+import 'package:avia_mobile_banking/core/providers/storage_providers.dart';
+import 'package:avia_mobile_banking/core/router/app_router.dart';
+import 'package:avia_mobile_banking/core/theme/app_theme.dart';
+import 'package:avia_mobile_banking/core/updates/update_providers.dart';
+import 'package:avia_mobile_banking/l10n/app_localizations_delegate.dart';
+import 'package:avia_mobile_banking/l10n/l10n.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() async {

@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.ssoad" "\0"
-            VALUE "FileDescription", "flutter_riverpod_clean_architecture" "\0"
+            VALUE "FileDescription", "Avia Mobile Banking"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
             VALUE "InternalName", "flutter_riverpod_clean_architecture" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2025 com.ssoad. All rights reserved." "\0"
             VALUE "OriginalFilename", "flutter_riverpod_clean_architecture.exe" "\0"
-            VALUE "ProductName", "flutter_riverpod_clean_architecture" "\0"
+            VALUE "ProductName", "Avia Mobile Banking"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

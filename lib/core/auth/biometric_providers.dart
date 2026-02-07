@@ -1,10 +1,10 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_riverpod_clean_architecture/core/analytics/analytics_providers.dart';
-import 'package:flutter_riverpod_clean_architecture/core/auth/biometric_service.dart';
-import 'package:flutter_riverpod_clean_architecture/core/auth/debug_biometric_service.dart';
-import 'package:flutter_riverpod_clean_architecture/core/auth/local_biometric_service.dart';
-import 'package:flutter_riverpod_clean_architecture/core/feature_flags/feature_flag_providers.dart';
+import 'package:avia_mobile_banking/core/analytics/analytics_providers.dart';
+import 'package:avia_mobile_banking/core/auth/biometric_service.dart';
+import 'package:avia_mobile_banking/core/auth/debug_biometric_service.dart';
+import 'package:avia_mobile_banking/core/auth/local_biometric_service.dart';
+import 'package:avia_mobile_banking/core/feature_flags/feature_flag_providers.dart';
 
 /// Provider for the biometric authentication service
 final biometricServiceProvider = Provider<BiometricService>((ref) {

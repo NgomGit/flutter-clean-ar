@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_riverpod_clean_architecture/core/auth/biometric_providers.dart';
-import 'package:flutter_riverpod_clean_architecture/core/auth/biometric_service.dart';
-import 'package:flutter_riverpod_clean_architecture/core/analytics/analytics_providers.dart';
+import 'package:avia_mobile_banking/core/auth/biometric_providers.dart';
+import 'package:avia_mobile_banking/core/auth/biometric_service.dart';
+import 'package:avia_mobile_banking/core/analytics/analytics_providers.dart';
 
 /// A widget that demonstrates the biometric authentication capabilities
 class BiometricsDemo extends ConsumerWidget {

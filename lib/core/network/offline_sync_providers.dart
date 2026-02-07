@@ -1,8 +1,8 @@
 import 'package:connectivity_plus/connectivity_plus.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_riverpod_clean_architecture/core/constants/app_constants.dart';
-import 'package:flutter_riverpod_clean_architecture/core/network/offline_sync_service.dart';
+import 'package:avia_mobile_banking/core/constants/app_constants.dart';
+import 'package:avia_mobile_banking/core/network/offline_sync_service.dart';
 import 'package:hive/hive.dart';
 
 /// Provider for connectivity service

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_riverpod_clean_architecture/features/chat/presentation/providers/chat_provider.dart';
-import 'package:flutter_riverpod_clean_architecture/features/chat/presentation/widgets/chat_bubble.dart';
+import 'package:avia_mobile_banking/features/chat/presentation/providers/chat_provider.dart';
+import 'package:avia_mobile_banking/features/chat/presentation/widgets/chat_bubble.dart';
 
 class ChatScreen extends ConsumerStatefulWidget {
   const ChatScreen({super.key});

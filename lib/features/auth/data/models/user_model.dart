@@ -1,4 +1,4 @@
-import 'package:flutter_riverpod_clean_architecture/features/auth/domain/entities/user_entity.dart';
+import 'package:avia_mobile_banking/features/auth/domain/entities/user_entity.dart';
 import 'package:json_annotation/json_annotation.dart';
 import 'package:equatable/equatable.dart';
 

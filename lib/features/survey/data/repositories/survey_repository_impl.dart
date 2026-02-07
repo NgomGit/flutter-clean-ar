@@ -1,10 +1,10 @@
 import 'package:fpdart/fpdart.dart';
-import 'package:flutter_riverpod_clean_architecture/core/error/exceptions.dart';
-import 'package:flutter_riverpod_clean_architecture/core/error/failures.dart';
-import 'package:flutter_riverpod_clean_architecture/features/survey/data/datasources/survey_remote_data_source.dart';
-import 'package:flutter_riverpod_clean_architecture/features/survey/data/models/survey_model.dart';
-import 'package:flutter_riverpod_clean_architecture/features/survey/domain/entities/survey_entity.dart';
-import 'package:flutter_riverpod_clean_architecture/features/survey/domain/repositories/survey_repository.dart';
+import 'package:avia_mobile_banking/core/error/exceptions.dart';
+import 'package:avia_mobile_banking/core/error/failures.dart';
+import 'package:avia_mobile_banking/features/survey/data/datasources/survey_remote_data_source.dart';
+import 'package:avia_mobile_banking/features/survey/data/models/survey_model.dart';
+import 'package:avia_mobile_banking/features/survey/domain/entities/survey_entity.dart';
+import 'package:avia_mobile_banking/features/survey/domain/repositories/survey_repository.dart';
 
 class SurveyRepositoryImpl implements SurveyRepository {
   final SurveyRemoteDataSource _remoteDataSource;

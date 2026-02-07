@@ -1,6 +1,6 @@
 import 'package:flutter/foundation.dart';
-import 'package:flutter_riverpod_clean_architecture/core/analytics/analytics_event.dart';
-import 'package:flutter_riverpod_clean_architecture/core/analytics/analytics_service.dart';
+import 'package:avia_mobile_banking/core/analytics/analytics_event.dart';
+import 'package:avia_mobile_banking/core/analytics/analytics_service.dart';
 
 /// Implementation of AnalyticsService using Firebase Analytics
 /// Note: In a real app, you would include the firebase_analytics package

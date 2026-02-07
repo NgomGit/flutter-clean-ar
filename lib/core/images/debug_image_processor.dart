@@ -1,7 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter_riverpod_clean_architecture/core/images/image_processor.dart';
+import 'package:avia_mobile_banking/core/images/image_processor.dart';
 
 /// A debug implementation of ImageProcessor for testing
 class DebugImageProcessor implements ImageProcessor {

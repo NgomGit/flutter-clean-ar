@@ -1,6 +1,6 @@
 import 'package:fpdart/fpdart.dart';
-import 'package:flutter_riverpod_clean_architecture/core/error/failures.dart';
-import 'package:flutter_riverpod_clean_architecture/features/auth/domain/entities/user_entity.dart';
+import 'package:avia_mobile_banking/core/error/failures.dart';
+import 'package:avia_mobile_banking/features/auth/domain/entities/user_entity.dart';
 
 abstract class AuthRepository {
   /// Login a user with email and password

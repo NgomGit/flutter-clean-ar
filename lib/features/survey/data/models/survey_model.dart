@@ -1,4 +1,4 @@
-import 'package:flutter_riverpod_clean_architecture/features/survey/domain/entities/survey_entity.dart';
+import 'package:avia_mobile_banking/features/survey/domain/entities/survey_entity.dart';
 
 class SurveyModel extends SurveyEntity {
   const SurveyModel({

@@ -1,15 +1,15 @@
 import 'package:fpdart/fpdart.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_riverpod_clean_architecture/core/constants/app_constants.dart';
-import 'package:flutter_riverpod_clean_architecture/core/error/exceptions.dart';
-import 'package:flutter_riverpod_clean_architecture/core/error/failures.dart';
-import 'package:flutter_riverpod_clean_architecture/core/providers/storage_providers.dart';
-import 'package:flutter_riverpod_clean_architecture/core/storage/local_storage_service.dart';
-import 'package:flutter_riverpod_clean_architecture/core/storage/secure_storage_service.dart';
-import 'package:flutter_riverpod_clean_architecture/features/auth/data/datasources/auth_remote_data_source.dart';
-import 'package:flutter_riverpod_clean_architecture/features/auth/data/models/user_model.dart';
-import 'package:flutter_riverpod_clean_architecture/features/auth/domain/entities/user_entity.dart';
-import 'package:flutter_riverpod_clean_architecture/features/auth/domain/repositories/auth_repository.dart';
+import 'package:avia_mobile_banking/core/constants/app_constants.dart';
+import 'package:avia_mobile_banking/core/error/exceptions.dart';
+import 'package:avia_mobile_banking/core/error/failures.dart';
+import 'package:avia_mobile_banking/core/providers/storage_providers.dart';
+import 'package:avia_mobile_banking/core/storage/local_storage_service.dart';
+import 'package:avia_mobile_banking/core/storage/secure_storage_service.dart';
+import 'package:avia_mobile_banking/features/auth/data/datasources/auth_remote_data_source.dart';
+import 'package:avia_mobile_banking/features/auth/data/models/user_model.dart';
+import 'package:avia_mobile_banking/features/auth/domain/entities/user_entity.dart';
+import 'package:avia_mobile_banking/features/auth/domain/repositories/auth_repository.dart';
 
 class AuthRepositoryImpl implements AuthRepository {
   final AuthRemoteDataSource _remoteDataSource;

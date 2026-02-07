@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_riverpod_clean_architecture/features/survey/domain/entities/survey_entity.dart';
-import 'package:flutter_riverpod_clean_architecture/features/survey/providers/survey_providers.dart';
+import 'package:avia_mobile_banking/features/survey/domain/entities/survey_entity.dart';
+import 'package:avia_mobile_banking/features/survey/providers/survey_providers.dart';
 
 /// Presentation layer state management
 /// This file contains only UI-related state providers

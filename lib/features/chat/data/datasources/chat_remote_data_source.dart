@@ -1,7 +1,7 @@
 import 'dart:async';
 import 'package:web_socket_channel/web_socket_channel.dart';
-import 'package:flutter_riverpod_clean_architecture/features/chat/data/models/message_model.dart';
-import 'package:flutter_riverpod_clean_architecture/core/utils/logger.dart';
+import 'package:avia_mobile_banking/features/chat/data/models/message_model.dart';
+import 'package:avia_mobile_banking/core/utils/logger.dart';
 
 abstract class ChatRemoteDataSource {
   Stream<MessageModel> get messages;

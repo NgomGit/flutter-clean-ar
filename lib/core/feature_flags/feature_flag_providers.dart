@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_riverpod_clean_architecture/core/analytics/analytics_providers.dart';
-import 'package:flutter_riverpod_clean_architecture/core/feature_flags/feature_flag_service.dart';
-import 'package:flutter_riverpod_clean_architecture/core/feature_flags/local_feature_flag_service.dart';
-import 'package:flutter_riverpod_clean_architecture/core/feature_flags/remote_feature_flag_service.dart';
+import 'package:avia_mobile_banking/core/analytics/analytics_providers.dart';
+import 'package:avia_mobile_banking/core/feature_flags/feature_flag_service.dart';
+import 'package:avia_mobile_banking/core/feature_flags/local_feature_flag_service.dart';
+import 'package:avia_mobile_banking/core/feature_flags/remote_feature_flag_service.dart';
 
 /// Key for default feature flags
 const Map<String, dynamic> kDefaultFeatureFlags = {

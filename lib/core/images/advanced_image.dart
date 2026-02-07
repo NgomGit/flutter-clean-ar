@@ -4,9 +4,9 @@ import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_riverpod_clean_architecture/core/images/debug_image_processor.dart';
-import 'package:flutter_riverpod_clean_architecture/core/images/image_processor.dart';
-import 'package:flutter_riverpod_clean_architecture/core/storage/cache_manager.dart';
+import 'package:avia_mobile_banking/core/images/debug_image_processor.dart';
+import 'package:avia_mobile_banking/core/images/image_processor.dart';
+import 'package:avia_mobile_banking/core/storage/cache_manager.dart';
 
 /// Provider for the image processor
 final imageProcessorProvider = Provider<ImageProcessor>((ref) {

@@ -1,6 +1,6 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_riverpod_clean_architecture/features/chat/domain/entities/message_entity.dart';
-import 'package:flutter_riverpod_clean_architecture/features/chat/providers/chat_providers.dart';
+import 'package:avia_mobile_banking/features/chat/domain/entities/message_entity.dart';
+import 'package:avia_mobile_banking/features/chat/providers/chat_providers.dart';
 
 /// Presentation layer state management
 /// This file contains only UI-related state providers

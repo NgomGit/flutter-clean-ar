@@ -1,9 +1,9 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_riverpod_clean_architecture/core/error/exceptions.dart';
-import 'package:flutter_riverpod_clean_architecture/core/network/api_client.dart';
-import 'package:flutter_riverpod_clean_architecture/core/providers/network_providers.dart';
-import 'package:flutter_riverpod_clean_architecture/core/utils/app_utils.dart';
-import 'package:flutter_riverpod_clean_architecture/features/auth/data/models/user_model.dart';
+import 'package:avia_mobile_banking/core/error/exceptions.dart';
+import 'package:avia_mobile_banking/core/network/api_client.dart';
+import 'package:avia_mobile_banking/core/providers/network_providers.dart';
+import 'package:avia_mobile_banking/core/utils/app_utils.dart';
+import 'package:avia_mobile_banking/features/auth/data/models/user_model.dart';
 
 abstract class AuthRemoteDataSource {
   /// Login a user with email and password

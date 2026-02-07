@@ -1,23 +1,23 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_riverpod_clean_architecture/core/accessibility/accessibility_providers.dart';
-import 'package:flutter_riverpod_clean_architecture/core/accessibility/accessibility_widgets.dart';
-import 'package:flutter_riverpod_clean_architecture/core/analytics/analytics_providers.dart';
+import 'package:avia_mobile_banking/core/accessibility/accessibility_providers.dart';
+import 'package:avia_mobile_banking/core/accessibility/accessibility_widgets.dart';
+import 'package:avia_mobile_banking/core/analytics/analytics_providers.dart';
 // Biometrics demo is imported directly
-import 'package:flutter_riverpod_clean_architecture/examples/biometrics_demo.dart';
-import 'package:flutter_riverpod_clean_architecture/core/feature_flags/feature_flag_providers.dart';
-import 'package:flutter_riverpod_clean_architecture/core/images/advanced_image.dart';
-import 'package:flutter_riverpod_clean_architecture/core/images/image_transformer.dart';
-import 'package:flutter_riverpod_clean_architecture/core/images/shimmer_placeholder.dart';
-import 'package:flutter_riverpod_clean_architecture/core/images/svg_renderer.dart';
-import 'package:flutter_riverpod_clean_architecture/core/logging/logger_provider.dart';
-import 'package:flutter_riverpod_clean_architecture/core/network/offline_sync_providers.dart';
-import 'package:flutter_riverpod_clean_architecture/core/network/offline_sync_service.dart';
-import 'package:flutter_riverpod_clean_architecture/core/notifications/notification_providers.dart';
+import 'package:avia_mobile_banking/examples/biometrics_demo.dart';
+import 'package:avia_mobile_banking/core/feature_flags/feature_flag_providers.dart';
+import 'package:avia_mobile_banking/core/images/advanced_image.dart';
+import 'package:avia_mobile_banking/core/images/image_transformer.dart';
+import 'package:avia_mobile_banking/core/images/shimmer_placeholder.dart';
+import 'package:avia_mobile_banking/core/images/svg_renderer.dart';
+import 'package:avia_mobile_banking/core/logging/logger_provider.dart';
+import 'package:avia_mobile_banking/core/network/offline_sync_providers.dart';
+import 'package:avia_mobile_banking/core/network/offline_sync_service.dart';
+import 'package:avia_mobile_banking/core/notifications/notification_providers.dart';
 // Theme handling is managed through feature flags
-import 'package:flutter_riverpod_clean_architecture/core/updates/update_providers.dart';
-import 'package:flutter_riverpod_clean_architecture/core/updates/update_service.dart';
-import 'package:flutter_riverpod_clean_architecture/core/utils/app_review_providers.dart';
+import 'package:avia_mobile_banking/core/updates/update_providers.dart';
+import 'package:avia_mobile_banking/core/updates/update_service.dart';
+import 'package:avia_mobile_banking/core/utils/app_review_providers.dart';
 
 import '../core/feature_flags/local_feature_flag_service.dart';
 

@@ -1,6 +1,6 @@
 import 'dart:async';
 import 'package:flutter/foundation.dart';
-import 'package:flutter_riverpod_clean_architecture/core/analytics/analytics_event.dart';
+import 'package:avia_mobile_banking/core/analytics/analytics_event.dart';
 
 /// Interface for analytics service implementations
 abstract class AnalyticsService {

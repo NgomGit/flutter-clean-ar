@@ -8,7 +8,7 @@ class AppConstants {
   static const String refreshTokenKey = 'refreshToken';
 
   // App constants
-  static const String appName = 'Flutter Riverpod Clean Architecture';
+  static const String appName = 'Avia Mobile Banking';
   static const String appVersion = '1.0.0';
   static const String packageName =
       'com.example.flutter_riverpod_clean_architecture';

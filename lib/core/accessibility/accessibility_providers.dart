@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_riverpod_clean_architecture/core/accessibility/accessibility_service.dart';
+import 'package:avia_mobile_banking/core/accessibility/accessibility_service.dart';
 
 /// Provider for the accessibility service
 final accessibilityServiceProvider = Provider<AccessibilityService>((ref) {

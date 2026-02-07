@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_riverpod_clean_architecture/core/providers/localization_providers.dart';
+import 'package:avia_mobile_banking/core/providers/localization_providers.dart';
 
 /// Service for handling language-specific assets in the application
 class LocalizedAssetService {

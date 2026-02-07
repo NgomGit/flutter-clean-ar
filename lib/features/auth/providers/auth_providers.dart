@@ -1,8 +1,8 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_riverpod_clean_architecture/features/auth/data/repositories/auth_repository_impl.dart';
-import 'package:flutter_riverpod_clean_architecture/features/auth/domain/usecases/login_use_case.dart';
-import 'package:flutter_riverpod_clean_architecture/features/auth/domain/usecases/logout_use_case.dart';
-import 'package:flutter_riverpod_clean_architecture/features/auth/domain/usecases/register_use_case.dart';
+import 'package:avia_mobile_banking/features/auth/data/repositories/auth_repository_impl.dart';
+import 'package:avia_mobile_banking/features/auth/domain/usecases/login_use_case.dart';
+import 'package:avia_mobile_banking/features/auth/domain/usecases/logout_use_case.dart';
+import 'package:avia_mobile_banking/features/auth/domain/usecases/register_use_case.dart';
 
 /// Data layer dependency injection providers
 /// These providers are responsible for creating and managing data layer instances

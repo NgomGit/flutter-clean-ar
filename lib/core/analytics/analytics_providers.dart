@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_riverpod_clean_architecture/core/analytics/analytics_event.dart';
-import 'package:flutter_riverpod_clean_architecture/core/analytics/analytics_service.dart';
-import 'package:flutter_riverpod_clean_architecture/core/analytics/firebase_analytics_service.dart';
-import 'package:flutter_riverpod_clean_architecture/core/feature_flags/feature_flag_providers.dart';
+import 'package:avia_mobile_banking/core/analytics/analytics_event.dart';
+import 'package:avia_mobile_banking/core/analytics/analytics_service.dart';
+import 'package:avia_mobile_banking/core/analytics/firebase_analytics_service.dart';
+import 'package:avia_mobile_banking/core/feature_flags/feature_flag_providers.dart';
 
 /// A debug analytics service for development
 class DebugAnalyticsService implements AnalyticsService {

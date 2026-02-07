@@ -1,18 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_riverpod_clean_architecture/core/constants/app_constants.dart';
-import 'package:flutter_riverpod_clean_architecture/core/providers/localization_providers.dart';
-import 'package:flutter_riverpod_clean_architecture/core/router/locale_aware_router.dart';
-import 'package:flutter_riverpod_clean_architecture/examples/localization_assets_demo.dart';
-import 'package:flutter_riverpod_clean_architecture/features/auth/presentation/screens/login_screen.dart';
-import 'package:flutter_riverpod_clean_architecture/features/auth/presentation/screens/register_screen.dart';
-import 'package:flutter_riverpod_clean_architecture/features/home/presentation/screens/home_screen.dart';
-import 'package:flutter_riverpod_clean_architecture/features/auth/presentation/providers/auth_provider.dart';
-import 'package:flutter_riverpod_clean_architecture/features/settings/presentation/screens/settings_screen.dart';
-import 'package:flutter_riverpod_clean_architecture/features/settings/presentation/screens/language_settings_screen.dart';
+import 'package:avia_mobile_banking/core/constants/app_constants.dart';
+import 'package:avia_mobile_banking/core/providers/localization_providers.dart';
+import 'package:avia_mobile_banking/core/router/locale_aware_router.dart';
+import 'package:avia_mobile_banking/examples/localization_assets_demo.dart';
+import 'package:avia_mobile_banking/features/auth/presentation/screens/login_screen.dart';
+import 'package:avia_mobile_banking/features/auth/presentation/screens/register_screen.dart';
+import 'package:avia_mobile_banking/features/home/presentation/screens/home_screen.dart';
+import 'package:avia_mobile_banking/features/auth/presentation/providers/auth_provider.dart';
+import 'package:avia_mobile_banking/features/settings/presentation/screens/settings_screen.dart';
+import 'package:avia_mobile_banking/features/settings/presentation/screens/language_settings_screen.dart';
 import 'package:go_router/go_router.dart';
-import 'package:flutter_riverpod_clean_architecture/features/chat/presentation/screens/chat_screen.dart';
-import 'package:flutter_riverpod_clean_architecture/features/survey/presentation/screens/survey_screen.dart';
+import 'package:avia_mobile_banking/features/chat/presentation/screens/chat_screen.dart';
+import 'package:avia_mobile_banking/features/survey/presentation/screens/survey_screen.dart';
 
 final routerProvider = Provider<GoRouter>((ref) {
   final authState = ref.watch(authProvider);

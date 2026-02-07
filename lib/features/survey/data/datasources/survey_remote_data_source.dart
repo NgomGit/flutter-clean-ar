@@ -1,5 +1,5 @@
-import 'package:flutter_riverpod_clean_architecture/features/survey/data/models/survey_model.dart';
-import 'package:flutter_riverpod_clean_architecture/core/error/exceptions.dart';
+import 'package:avia_mobile_banking/features/survey/data/models/survey_model.dart';
+import 'package:avia_mobile_banking/core/error/exceptions.dart';
 
 abstract class SurveyRemoteDataSource {
   Future<void> submitSurvey(SurveyModel survey);

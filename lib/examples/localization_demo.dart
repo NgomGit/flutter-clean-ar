@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:flutter_riverpod_clean_architecture/core/localization/language_selector_widget.dart';
-import 'package:flutter_riverpod_clean_architecture/core/providers/localization_providers.dart';
-import 'package:flutter_riverpod_clean_architecture/l10n/l10n.dart';
+import 'package:avia_mobile_banking/core/localization/language_selector_widget.dart';
+import 'package:avia_mobile_banking/core/providers/localization_providers.dart';
+import 'package:avia_mobile_banking/l10n/l10n.dart';
 import 'package:intl/intl.dart';
 
 class LocalizationDemo extends ConsumerWidget {
